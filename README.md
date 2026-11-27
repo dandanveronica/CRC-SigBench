@@ -235,6 +235,4 @@ supplementary material of the companion article (Section 2.11).
 
 ## Citation
 
-Yang D, Chen P, Wang J, Zhao L, Xiang T, Wu Z. Colorectal cancer prognostic signatures carry a
-real but unusable signal: a meta-research re-evaluation of 312 published signatures across 2,496
-external validations. *Journal of Clinical Epidemiology* — manuscript in submission, October 2026.
+Yang D, Chen P, Wang J, Zhao L, Xiang T. Colorectal cancer prognostic signatures carry a real but clinically unusable signal: a meta-research re-evaluation of 312 published signatures across 2,496 external validations. Manuscript under peer review, November 2026.
